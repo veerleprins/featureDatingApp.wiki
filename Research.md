@@ -32,7 +32,7 @@ Bumble is een online dating platform voor singles om nieuwe mensen te leren kenn
 De applicatie wordt gebruikt om nieuwe mensen te ontmoeten. Zo zijn er verschillende Bumble versies: Bumble BFF (speciaal voor het zoeken van beste vrienden) en Bumble - zakelijk.
 
 ### User search:
-Bumble richt zich niet op een specifieke doelgroep. Wel is de grootste doelgroep mensen tussen 25 en 35 jaar. Ook zijn er meer vrouwen actief op Bumble dan op andere dating apps aangezien deze vrouwen slechtere ervaringen hebben bij andere apps. 
+Bumble richt zich niet op een specifieke doelgroep. Wel is de grootste doelgroep mensen tussen 25 en 35 jaar. Ook zijn er meer vrouwen actief op Bumble dan op andere dating apps aangezien deze vrouwen slechtere ervaringen hebben bij andere apps. [Bron](https://www.datingappkiezen.nl/review/bumble/)
 
 ### User actions:
 - Account aanmaken met behulp van een facebook account/telefoonnummer.
