@@ -5,11 +5,6 @@ In de eerste fase is er onderzoek gedaan naar bestaande dating applicaties. Tijd
 ![Homepage https://tinder.com/?lang=nl](https://github.com/veerleprins/featureDatingApp/blob/master/images/imagesWiki/tinder.png)
 
 #### Omschrijving:
-
-### HappyPancake:
-![Homepage https://tinder.com/?lang=nl](https://github.com/veerleprins/featureDatingApp/blob/master/images/imagesWiki/happypancake.png)
-
-#### Omschrijving:
 Tinder is een online dating applicatie om een potentiële match te vinden gebaseerd op de locatie van de gebruiker. Om een account aan te kunnen maken moet de gebruiker minimaal 18 jaar oud zijn en hij vind zijn matchdoor naar links of naar rechts te swipen.[Bron]()
 
 #### Gebruik van de app:
@@ -20,6 +15,21 @@ Tinder is voor iedereen boven de 18 jaar oud te gebruiken. Zowel hetero's als ho
 
 #### Gebruikers interactie
 Gebruikers kunnen 
+
+### HappyPancake:
+![Homepage https://tinder.com/?lang=nl](https://github.com/veerleprins/featureDatingApp/blob/master/images/imagesWiki/happypancake.png)
+
+#### Omschrijving:
+...
+
+#### Gebruik van de app:
+...
+
+#### Doelgroep:
+...
+
+#### Gebruikers interactie
+...
 
 ### Hinge:
 ![Homepage https://tinder.com/?lang=nl](https://github.com/veerleprins/featureDatingApp/blob/master/images/imagesWiki/hinge.png)
