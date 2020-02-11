@@ -1,5 +1,5 @@
 # Benchmark creation:
-In de eerste fase is er onderzoek gedaan naar bestaande dating applicaties. Tijdens dit onderzoek is er gekeken naar de apps: Tinder, HappyPancake, EliteDating en Hot or Not.
+In de eerste fase is er onderzoek gedaan naar bestaande dating applicaties. Tijdens dit onderzoek is er gekeken naar de apps: Tinder, Bumble, EliteDating en Hot or Not.
 
 ## Tinder: 
 ![Homepage https://tinder.com/?lang=nl](https://github.com/veerleprins/featureDatingApp/blob/master/images/imagesWiki/tinder.png)
