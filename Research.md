@@ -83,5 +83,3 @@ Hot or Not is eigenlijk voor iedereen te gebruiken aangezien iedereen namelijk e
 
 ### Playful user interactions:
 - Kennismakingsspel -> Het drukken op het kruisje (not) of op het hartje (hot).
-
-# Styleguide:
