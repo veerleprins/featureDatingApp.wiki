@@ -20,39 +20,40 @@ Tinder is voor iedereen boven de 18 jaar oud te gebruiken. Zowel hetero's als ho
 - Berichten/foto's ontvangen van matches.
 
 ### Playful user interactions:
-- Swipen van mogelijke matches ('like' functie).
+- Swipen van mogelijke matches ('like'-functie).
 
-## HappyPancake:
-![Homepage https://tinder.com/?lang=nl](https://github.com/veerleprins/featureDatingApp/blob/master/images/imagesWiki/happypancake.png)
+## Bumble:
+![Homepage https://tinder.com/?lang=nl](https://github.com/veerleprins/featureDatingApp/blob/master/images/imagesWiki/bumble.png)
 
 ### Description:
-HappyPancake is een online dating platform voor singles om nieuwe mensen te leren kennen. De app is oorspronkelijk ontstaan in Zweden en Finland en is wegens succes overgevlogen naar Nederland. 
+Bumble is een online dating platform voor singles om nieuwe mensen te leren kennen.
 
 ### User intentions:
-De applicatie wordt gebruikt 
+De applicatie wordt gebruikt om nieuwe mensen te ontmoeten. Zo zijn er verschillende Bumble versies: Bumble BFF (speciaal voor het zoeken van beste vrienden) en Bumble - zakelijk.
 
 ### User search:
-...
+Bumble richt zich niet op een specifieke doelgroep. Wel is de grootste doelgroep mensen tussen 25 en 35 jaar. Ook zijn er meer vrouwen actief op Bumble dan op andere dating apps aangezien deze vrouwen slechtere ervaringen hebben bij andere apps. 
 
 ### User actions:
 - Account aanmaken met behulp van een facebook account/telefoonnummer.
+- Profiel aanmaken.
 - Berichten/foto's versturen naar matches.
 - Berichten/foto's ontvangen van matches.
 
 ### Playful user interactions:
-...
+- Vrouw moet het gesprek beginnen bij een hetero match.
 
 ## EliteDating:
 ![Homepage https://tinder.com/?lang=nl](https://github.com/veerleprins/featureDatingApp/blob/master/images/imagesWiki/EliteDating.png)
 
 ### Description:
-ElieDating is een online dating platform speciaal ontwikkelt voor hoger opgeleiden. 
+EliteDating is een online dating platform speciaal ontwikkelt voor hoger opgeleiden. 
 
 ### User intentions:
-De applicatie wordt gebruikt om een serieuze relatie te vinden.
+De applicatie wordt gebruikt om op date te gaan en hier uiteindelijk een serieuze relatie aan over te houden.
 
 ### User search:
-EliteDating wordt vooral gebruikt door mensen boven de 30 jaar die op zoek zijn naar een serieuze relatie.
+EliteDating wordt vooral gebruikt door mensen boven de 30 jaar met een hoge opleiding. Dit kunnen zowel hetero's als homo's zijn. [Bron](https://www.datingsitekiezen.nl/hoger-opgeleiden/elitedating/)
 
 ### User actions:
 - Account aanmaken met behulp van een e-mailadres.
@@ -61,16 +62,16 @@ EliteDating wordt vooral gebruikt door mensen boven de 30 jaar die op zoek zijn 
 - Berichten/foto's ontvangen van matches.
 
 ### Playful user interactions:
-- Persoonlijkheidstest om te bepalen welke gebruikers mogelijke matches zijn.
+- Persoonlijkheidstest om te bepalen welke gebruikers mogelijke matches zijn. [Bron](https://www.datingsitekiezen.nl/hoger-opgeleiden/elitedating/)
 
 ## Hot or not:
 ![Homepage https://tinder.com/?lang=nl](https://github.com/veerleprins/featureDatingApp/blob/master/images/imagesWiki/hotornot.png)
 
 ### Description:
-Hot or not is een online platform waarop gebruikers elkaar beoordelen op de aantrekkelijkheid van de geüploade foto's. Het is gemaakt door de makers van de dating applicatie Badoo
+Hot or not is een online platform waarop gebruikers elkaar beoordelen op de aantrekkelijkheid van de geüploade foto's. Het is gemaakt door de makers van de dating applicatie [Badoo](https://badoo.com/nl/).
 
 ### User intentions:
-De app wordt over het algemeen gebruikt om nieuwe mensen te leren kennen. Dit kunnen zowel gewoon chatten als vriendschappen of daten zijn.
+De app wordt over het algemeen gebruikt om nieuwe mensen te leren kennen. Dit kunnen zowel gewoon chatten als vriendschappen of daten zijn. [Bron](https://www.datingsitekiezen.nl/jongeren-dating/hot-or-not/)
 
 ### User search:
 Hot or Not is eigenlijk voor iedereen te gebruiken aangezien iedereen namelijk een gratis account kan aanmaken. Toch is de applicatie vooral gericht op jongeren onder de 30 jaar. [Bron](https://www.datingsitekiezen.nl/jongeren-dating/hot-or-not/)
