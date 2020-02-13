@@ -2,7 +2,7 @@
 In de eerste fase is er onderzoek gedaan naar bestaande dating applicaties. Tijdens dit onderzoek is er gekeken naar de apps: Tinder, Bumble, EliteDating en Hot or Not.
 
 ## Tinder: 
-![Homepage https://tinder.com/?lang=nl](https://github.com/veerleprins/featureDatingApp/blob/master/images/imagesWiki/tinder.png)
+<img width="1672" alt="tinder" src="https://user-images.githubusercontent.com/35265583/74377750-db93cc00-4de4-11ea-96aa-9a7c08187edd.png">
 
 ### Description:
 Tinder is een online dating applicatie om een potentiële match te vinden gebaseerd op de locatie van de gebruiker. Om een account aan te kunnen maken moet de gebruiker minimaal 18 jaar oud zijn en hij vind zijn match door naar links of naar rechts te swipen. [Bron]()
@@ -23,7 +23,7 @@ Tinder is voor iedereen boven de 18 jaar oud te gebruiken. Zowel hetero's als ho
 - Swipen van mogelijke matches ('like'-functie).
 
 ## Bumble:
-![Homepage https://tinder.com/?lang=nl](https://github.com/veerleprins/featureDatingApp/blob/master/images/imagesWiki/bumble.png)
+<img width="1631" alt="bumble" src="https://user-images.githubusercontent.com/35265583/74377734-d5055480-4de4-11ea-9968-b6a50c26f9f1.png">
 
 ### Description:
 Bumble is een online dating platform voor singles om nieuwe mensen te leren kennen.
@@ -44,7 +44,7 @@ Bumble richt zich niet op een specifieke doelgroep. Wel is de grootste doelgroep
 - Vrouw moet het gesprek beginnen bij een hetero match.
 
 ## EliteDating:
-![Homepage https://tinder.com/?lang=nl](https://github.com/veerleprins/featureDatingApp/blob/master/images/imagesWiki/EliteDating.png)
+<img width="1653" alt="EliteDating" src="https://user-images.githubusercontent.com/35265583/74377742-d9317200-4de4-11ea-8807-b043d290c245.png">
 
 ### Description:
 EliteDating is een online dating platform speciaal ontwikkelt voor hoger opgeleiden. 
@@ -65,7 +65,7 @@ EliteDating wordt vooral gebruikt door mensen boven de 30 jaar met een hoge ople
 - Persoonlijkheidstest om te bepalen welke gebruikers mogelijke matches zijn. [Bron](https://www.datingsitekiezen.nl/hoger-opgeleiden/elitedating/)
 
 ## Hot or not:
-![Homepage https://tinder.com/?lang=nl](https://github.com/veerleprins/featureDatingApp/blob/master/images/imagesWiki/hotornot.png)
+<img width="1566" alt="hotornot" src="https://user-images.githubusercontent.com/35265583/74377748-dafb3580-4de4-11ea-9d76-82a45ad93f44.png">
 
 ### Description:
 Hot or not is een online platform waarop gebruikers elkaar beoordelen op de aantrekkelijkheid van de geüploade foto's. Het is gemaakt door de makers van de dating applicatie [Badoo](https://badoo.com/nl/).
