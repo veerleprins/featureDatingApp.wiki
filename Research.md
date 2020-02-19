@@ -1,9 +1,9 @@
 # Benchmark creation:
 In the first phase, research was done into existing dating applications. The following applications were looked at: 
-- Tinder
-- Bumble
-- EliteDating
-- Hot or Not
+- [Tinder]()
+- [Bumble]()
+- [EliteDating]()
+- [Hot or Not]()
 
 ## Tinder: 
 <img width="1672" alt="tinder" src="https://user-images.githubusercontent.com/35265583/74377750-db93cc00-4de4-11ea-96aa-9a7c08187edd.png">
@@ -25,7 +25,7 @@ Tinder can be used by anyone above the age of 18. Both hetrosexuals and gays use
 
 
 ### Playful user interactions:
-- Swipe possible matches ('like'-functie).
+- Swipe possible matches ('like'-function).
 
 ## Bumble:
 <img width="1631" alt="bumble" src="https://user-images.githubusercontent.com/35265583/74377734-d5055480-4de4-11ea-9968-b6a50c26f9f1.png">
