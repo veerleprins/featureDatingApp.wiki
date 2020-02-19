@@ -1,85 +1,91 @@
 # Benchmark creation:
-In de eerste fase is er onderzoek gedaan naar bestaande dating applicaties. Tijdens dit onderzoek is er gekeken naar de apps: Tinder, Bumble, EliteDating en Hot or Not.
+In the first phase, research was done into existing dating applications. The following applications were looked at: 
+- Tinder
+- Bumble
+- EliteDating
+- Hot or Not
 
 ## Tinder: 
 <img width="1672" alt="tinder" src="https://user-images.githubusercontent.com/35265583/74377750-db93cc00-4de4-11ea-96aa-9a7c08187edd.png">
 
 ### Description:
-Tinder is een online dating applicatie om een potentiële match te vinden gebaseerd op de locatie van de gebruiker. Om een account aan te kunnen maken moet de gebruiker minimaal 18 jaar oud zijn en hij vind zijn match door naar links of naar rechts te swipen. [Bron]()
+Tinder is an online dating application to find a potential match based on the user's location. To be able to create an account, the user must be at least 18 years old. The user will find his potential match by swiping left or right. [Bron](https://www.help.tinder.com/hc/nl/articles/115003356626-Wat-is-de-minimumleeftijd-voor-Tinder-)
 
 ### User intentions:
-De app wordt over het algemeen gebruikt om nieuwe mensen te leren kennen. Soms leiden deze nieuwe connecties tot daten of zelfs lange relaties.
+Tinder is generally used to get in touch with new people. Sometimes these new connections lead to dating or even long term relationships.
 
 ### User search:
-Tinder is voor iedereen boven de 18 jaar oud te gebruiken. Zowel hetero's als homo's gebruiken de app om de ideale partner te vinden. Wel is de grootste doelgroep van tinder mensen in de leeftijd van 25 tot 35 jaar. [Bron](https://www.masterflirt.nl/tinder-faq/),[Bron2](https://dedatingwijzer.nl/tinder/)
+Tinder can be used by anyone above the age of 18. Both hetrosexuals and gays use the application to find the ideal partner. But the largest target group of tinder are people between the age of 25 and 35. [Bron](https://www.masterflirt.nl/tinder-faq/),[Bron2](https://dedatingwijzer.nl/tinder/)
 
 ### User actions:
-- Account aanmaken met behulp van een facebook account/telefoonnummer.
-- Niet zoeken op mensen maar wel in de matches.
-- Berichten/foto's versturen naar matches.
-- Berichten/foto's ontvangen van matches.
+- Creating an account using a facebook account or telephone number.
+- Search within the list of matches.
+- Sending messages/photo's to matches.
+- Receiving messages/photo's from matches.
+
 
 ### Playful user interactions:
-- Swipen van mogelijke matches ('like'-functie).
+- Swipe possible matches ('like'-functie).
 
 ## Bumble:
 <img width="1631" alt="bumble" src="https://user-images.githubusercontent.com/35265583/74377734-d5055480-4de4-11ea-9968-b6a50c26f9f1.png">
 
 ### Description:
-Bumble is een online dating platform voor singles om nieuwe mensen te leren kennen.
+Bumble is an online dating application for singles to get in touch with other singles.
 
 ### User intentions:
-De applicatie wordt gebruikt om nieuwe mensen te ontmoeten. Zo zijn er verschillende Bumble versies: Bumble BFF (speciaal voor het zoeken van beste vrienden) en Bumble - zakelijk.
+The application is used to meet new people. There are several Bumble versions: Bumble BFF (especially for finding best friends) and Bumble - Business (especifally for finding a business partner).
 
 ### User search:
-Bumble richt zich niet op een specifieke doelgroep. Wel is de grootste doelgroep mensen tussen 25 en 35 jaar. Ook zijn er meer vrouwen actief op Bumble dan op andere dating apps aangezien deze vrouwen slechtere ervaringen hebben bij andere apps. [Bron](https://www.datingappkiezen.nl/review/bumble/)
+Bumble doesn't focus on a specific target group. However, 
+the largest target group of users is between the age of 25 and 35 years old. There are also more women on Bumble than on other dating applications. [Bron](https://www.datingappkiezen.nl/review/bumble/)
 
 ### User actions:
-- Account aanmaken met behulp van een facebook account/telefoonnummer.
-- Profiel aanmaken.
-- Berichten/foto's versturen naar matches.
-- Berichten/foto's ontvangen van matches.
+- Creating an account using a facebook account or telephone number.
+- Create a profile.
+- Sending messages/photo's to matches.
+- Receiving messages/photo's from matches.
 
 ### Playful user interactions:
-- Vrouw moet het gesprek beginnen bij een hetero match.
+- Woman must start the conversation in a straight match.
 
 ## EliteDating:
 <img width="1653" alt="EliteDating" src="https://user-images.githubusercontent.com/35265583/74377742-d9317200-4de4-11ea-8807-b043d290c245.png">
 
 ### Description:
-EliteDating is een online dating platform speciaal ontwikkelt voor hoger opgeleiden. 
+EliteDating is an online dating platform specially developed for the higher educated.
 
 ### User intentions:
-De applicatie wordt gebruikt om op date te gaan en hier uiteindelijk een serieuze relatie aan over te houden.
+The application is used to go on dates and to get a serious relationship at the end.
 
 ### User search:
-EliteDating wordt vooral gebruikt door mensen boven de 30 jaar met een hoge opleiding. Dit kunnen zowel hetero's als homo's zijn. [Bron](https://www.datingsitekiezen.nl/hoger-opgeleiden/elitedating/)
+EliteDating is mainly used by people over 30 with a high education. This can be both heterosexuals and gays. [Bron](https://www.datingsitekiezen.nl/hoger-opgeleiden/elitedating/)
 
 ### User actions:
-- Account aanmaken met behulp van een e-mailadres.
-- Profiel aanmaken met behulp van een persoonlijkheidstest.
-- Berichten/foto's versturen naar matches.
-- Berichten/foto's ontvangen van matches.
+- Creating an account using an email address.
+- Creating a profile using a personality test.
+- Sending messages/photo's to matches.
+- Receiving messages/photo's from matches.
 
 ### Playful user interactions:
-- Persoonlijkheidstest om te bepalen welke gebruikers mogelijke matches zijn. [Bron](https://www.datingsitekiezen.nl/hoger-opgeleiden/elitedating/)
+- Personality test to determine which users are potential matches. [Bron](https://www.datingsitekiezen.nl/hoger-opgeleiden/elitedating/)
 
 ## Hot or not:
 <img width="1566" alt="hotornot" src="https://user-images.githubusercontent.com/35265583/74377748-dafb3580-4de4-11ea-9d76-82a45ad93f44.png">
 
 ### Description:
-Hot or not is een online platform waarop gebruikers elkaar beoordelen op de aantrekkelijkheid van de geüploade foto's. Het is gemaakt door de makers van de dating applicatie [Badoo](https://badoo.com/nl/).
+Hot or Not is an online dating platform on which users rate each other on the attractiveness of the uploaded photo's. Funny fact: It is developed by the makers of the dating application [Badoo](https://badoo.com/nl/).
 
 ### User intentions:
-De app wordt over het algemeen gebruikt om nieuwe mensen te leren kennen. Dit kunnen zowel gewoon chatten als vriendschappen of daten zijn. [Bron](https://www.datingsitekiezen.nl/jongeren-dating/hot-or-not/)
+The application is generally used to get to know new people. These can be just chats, friendships or dating. [Bron](https://www.datingsitekiezen.nl/jongeren-dating/hot-or-not/)
 
 ### User search:
-Hot or Not is eigenlijk voor iedereen te gebruiken aangezien iedereen namelijk een gratis account kan aanmaken. Toch is de applicatie vooral gericht op jongeren onder de 30 jaar. [Bron](https://www.datingsitekiezen.nl/jongeren-dating/hot-or-not/)
+Hot or Not can be used by everyone since anyone can create a free account. Nevertheless, the application is primarily aimed at young people under the age of 30. [Bron](https://www.datingsitekiezen.nl/jongeren-dating/hot-or-not/)
 
 ### User actions:
-- Account aanmaken met behulp van een facebook account.
-- Berichten/foto's versturen naar 'hot' matches.
-- Berichten/foto's ontvangen van 'hot' matches.
+- Creating an account using a facebook account.
+- Sending messages/photo's to 'hot' users (=matches).
+- Receiving messages/photo's from 'hot' users (=matches).
 
 ### Playful user interactions:
-- Kennismakingsspel -> Het drukken op het kruisje (not) of op het hartje (hot).
+- Introduction game -> Pressing the cross (not) or the heart (hot).
