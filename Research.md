@@ -1,9 +1,9 @@
 # Benchmark creation:
 In the first phase, research was done into existing dating applications. The following applications were looked at: 
-- [Tinder](##tinder)
-- [Bumble](##bumble)
-- [EliteDating](##eliteDating)
-- [Hot or Not](##hot-or-not)
+- [Tinder](#tinder)
+- [Bumble](#bumble)
+- [EliteDating](#elitedating)
+- [Hot or Not](#hot-or-not)
 
 ## Tinder: 
 <img width="1672" alt="tinder" src="https://user-images.githubusercontent.com/35265583/74377750-db93cc00-4de4-11ea-96aa-9a7c08187edd.png">
