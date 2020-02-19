@@ -17,6 +17,6 @@ The blue color is used for the buttons and to highlight important components.
 Using a border-radius of 5px to soften the look and feel.
 
 ## Images:
-<img alt="Unsplash_male" src="https://user-images.githubusercontent.com/35265583/74879658-e3fe8080-5369-11ea-9428-39f24a173407.jpg">
+<img max-width="1600" alt="Unsplash_male" src="https://user-images.githubusercontent.com/35265583/74879658-e3fe8080-5369-11ea-9428-39f24a173407.jpg">
 
-<img alt="Unsplash_female" src="https://user-images.githubusercontent.com/35265583/74879664-e7920780-5369-11ea-8257-43a20e769818.jpg">
+<img max-width="1600" alt="Unsplash_female" src="https://user-images.githubusercontent.com/35265583/74879664-e7920780-5369-11ea-8257-43a20e769818.jpg">
