@@ -2,7 +2,7 @@
 1. [Research](https://github.com/veerleprins/featureDatingApp/wiki/Research)
 2. [Style Guide](https://github.com/veerleprins/featureDatingApp/wiki/Styleguide)
 3. [Job stories](https://github.com/veerleprins/featureDatingApp/wiki/JobStory)
-4. 
+4. [Wireflow](https://github.com/veerleprins/featureDatingApp/wiki/Wireflow)
 
 
 ***
