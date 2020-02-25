@@ -8,12 +8,12 @@
 ***
 
 **Back-end:**
-1. []()
+1. [Setting up Server](https://github.com/veerleprins/featureDatingApp/wiki/Server)
 2. []()
 3. []()
 4. []()
 
 **Front-end:**
-1. [Breakdown]()
+1. [Breakdown](https://github.com/veerleprins/featureDatingApp/wiki/Breakdown)
 2. [Workload](https://github.com/veerleprins/featureDatingApp/wiki/Workload)
 3. [Codeplan](https://github.com/veerleprins/featureDatingApp/wiki/Codeplan)
