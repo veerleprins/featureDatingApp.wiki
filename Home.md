@@ -6,11 +6,12 @@ This wiki describes the process of creating a feature for an online dating appli
 The following shows what has been done per week:
 
 ### Week 1:
-- [Research analyse](https://github.com/veerleprins/featureDatingApp/wiki/Research)
+- [Research](https://github.com/veerleprins/featureDatingApp/wiki/Research)
 - [Styleguide](https://github.com/veerleprins/featureDatingApp/wiki/Styleguide)
 
 ## Week 2:
 - [Job Story](https://github.com/veerleprins/featureDatingApp/wiki/JobStory)
-- [HTML breakdown]()
+- [HTML breakdown](https://github.com/veerleprins/featureDatingApp/wiki/Breakdown)
 - [Workload](https://github.com/veerleprins/featureDatingApp/wiki/Workload)
-- []()
+- [Sitemap](https://github.com/veerleprins/featureDatingApp/wiki/Sitemap)
+- [Wireframe](https://github.com/veerleprins/featureDatingApp/wiki/Wireframe)
