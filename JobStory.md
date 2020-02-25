@@ -1,11 +1,11 @@
-Om te kunnen beginnen aan een feature is er een job story gemaakt. 
-
-
-
+After the research phase, a job story was created.
 
 ## Versions:
+### Versie 1
+When I am on the couch, I want to be able to filter so that I get a match with my specific preferences.
 
+### Versie 2
+When I'm sitting on the couch at home, I want to be able to filter on specific movies so that I get a match with someone with the same movie preferences.
 
 ## Final version:
-Wanneer ik met mijn telefoon thuis op de bank zit, wil ik kunnen filteren op de filmvoorkeuren van mijn mogelijke matches zodat ik later geen ruzie krijg over welke film we willen kijken op Netflix. 
-
+When I sit on the couch at home with my phone in my hands, I want to be able to filter on the movie preferences of my possible matches, so that I don't have a fight in the future about which movie we're going to watch (for example on Netflix).
