@@ -16,4 +16,4 @@
 **Front-end:**
 1. [Breakdown]()
 2. [Workload](https://github.com/veerleprins/featureDatingApp/wiki/Workload)
-3. []()
+3. [Codeplan](https://github.com/veerleprins/featureDatingApp/wiki/Codeplan)
