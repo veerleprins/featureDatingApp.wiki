@@ -1,10 +1,10 @@
 After the research phase, a job story was created.
 
 ## Versions:
-### Versie 1
+### Version 1
 When I am on the couch, I want to be able to filter so that I get a match with my specific preferences.
 
-### Versie 2
+### Version 2
 When I'm sitting on the couch at home, I want to be able to filter on specific movies so that I get a match with someone with the same movie preferences.
 
 ## Final version:
