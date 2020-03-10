@@ -8,7 +8,7 @@ During dating it is of course the intention that you find someone who can give b
 Because it is important that every user, regardless of age, should be able to use my feature, I have chosen to use the font *Inter*. Inter is a sans-serif font and in my opinion fits my sleek design and is easy to read. From Inter I want to use three font weights in my feature: Regular, Medium and Bold. Using only three font weights reduces the page load time for the user.
 
 
-<img width="1672" alt="Font" src="https://user-images.githubusercontent.com/35265583/76356652-9648b880-6316-11ea-8284-a2df6e01a5e6.png">
+<img width="1672" alt="Font" src="https://user-images.githubusercontent.com/35265583/76363522-7cfa3900-6323-11ea-877d-57f33e13fc50.png">
 
 <img width="1672" alt="Lettertype" src="https://user-images.githubusercontent.com/35265583/76356656-96e14f00-6316-11ea-91fc-986b1b260067.png">
 
