@@ -1,6 +1,6 @@
 # Job story
 
-To understand the design problem better, we frame the problem in a job story. We write the problem of real users by writing job stories [Source7](https://uxdesign.cc/better-stories-with-job-story-3467de354f45). Based on my research, I have written a job story that matches the filter function. I have made several versions that are getting more and more specific each time.
+To understand the design problem better, we frame the problem in a job story. We write the problem of real users by writing job stories [Source8](https://uxdesign.cc/better-stories-with-job-story-3467de354f45). Based on my research, I have written a job story that matches the filter function. I have made several versions that are getting more and more specific each time.
 
 ## Versions:
 ### Version 1

@@ -7,11 +7,10 @@
 6. [Breakdown](https://github.com/veerleprins/featureDatingApp/wiki/Breakdown)
 7. [Codeplan](https://github.com/veerleprins/featureDatingApp/wiki/Codeplan)
 8. [Workload](https://github.com/veerleprins/featureDatingApp/wiki/Workload)
-9. [Feedback time](https://github.com/veerleprins/featureDatingApp/wiki/Feedback)
-10. [Code Editors]()
-11. [Code Standards]()
-12. [Technical research](https://github.com/veerleprins/featureDatingApp/wiki/CodeStandards)
-13. [Linters](https://github.com/veerleprins/featureDatingApp/wiki/Linters)
+9. [Feedback](https://github.com/veerleprins/featureDatingApp/wiki/Feedback)
+10. [Code Standards](https://github.com/veerleprins/featureDatingApp/wiki/CodeStandards)
+11. [Technical research]()
+12. [Linters](https://github.com/veerleprins/featureDatingApp/wiki/Linters)
 
 
 ***

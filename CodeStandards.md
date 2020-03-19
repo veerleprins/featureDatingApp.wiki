@@ -25,7 +25,7 @@ HTML5 uses many different elements. It is important that this is semantic. Why w
   </nav>
 <footer>
 ````
-[Source](https://learn.shayhowe.com/html-css/writing-your-best-code/)
+[Source11](https://learn.shayhowe.com/html-css/writing-your-best-code/)
 
 ### Use alt attribute with images
 Images should include the alt attribute. Imagine the image is not working. The user should still be able to know what he should have seen.
@@ -42,7 +42,7 @@ Also for screen readers so that blind / visually impaired people can understand 
 ````html
 <img src="rabbit.jpg" alt="A white rabbit laying in the grass">
 ````
-[Source](https://learn.shayhowe.com/html-css/writing-your-best-code/)
+[Source11](https://learn.shayhowe.com/html-css/writing-your-best-code/)
 
 ### Formatting
 Formatting is the way you write readable code. For example, this could be nesting your code.
@@ -67,7 +67,7 @@ Formatting is the way you write readable code. For example, this could be nestin
   </ul>
 </nav>
 ````
-[Source](https://developer.joomla.org/coding-standards/html.html)
+[Source12](https://developer.joomla.org/coding-standards/html.html)
 
 ## CSS
 ### Don't use inline styles
@@ -88,7 +88,7 @@ p {
   font-size: 18px;
 }
 ````
-[Source](https://learn.shayhowe.com/html-css/writing-your-best-code/)
+[Source11](https://learn.shayhowe.com/html-css/writing-your-best-code/)
 
 ### Use multiple lines & spaces
 It is better to place all the selectors and declarations on a new line. It is better for readability & to maintain.
@@ -106,7 +106,7 @@ body {
   font-size: 18px;
 }
 ````
-[Source](https://learn.shayhowe.com/html-css/writing-your-best-code/)
+[Source11](https://learn.shayhowe.com/html-css/writing-your-best-code/)
 
 ### Document CSS with a style guide in mind
 This prevents you from typing anything at the top of your document, which is overwritten at the bottom of your code.
@@ -132,7 +132,7 @@ p:nth-of-type() {
   color: blue;
 }
 ````
-[Source](https://webdesign.tutsplus.com/articles/css-documentation-best-practices--cms-30139)
+[Source13](https://webdesign.tutsplus.com/articles/css-documentation-best-practices--cms-30139)
 
 ## JavaScript
 ### Declare variables outside of for loop
@@ -155,7 +155,7 @@ for(let i = 0; i < someArray.length; i++) {
    console.log(i);
 }
 ````
-[Source](https://code.tutsplus.com/tutorials/24-javascript-best-practices-for-beginners--net-5399)
+[Source13](https://code.tutsplus.com/tutorials/24-javascript-best-practices-for-beginners--net-5399)
 ### Reduce globals
 By reducing the amount of global variables, you reduce the change of bad interactions. In addition, it ensures clear code.
 
@@ -177,7 +177,7 @@ let person = {
   location: "Englang"
 }
 ````
-[Source](https://code.tutsplus.com/tutorials/24-javascript-best-practices-for-beginners--net-5399)
+[Source13](https://code.tutsplus.com/tutorials/24-javascript-best-practices-for-beginners--net-5399)
 
 ### Use semicolons
 Although the page often works without semicolons, it is better to use semicolons for legibility and certainty.
@@ -200,4 +200,4 @@ function logSomething(num1, num2) {
   return num1 * num2;
 }
 ````
-[Source](https://code.tutsplus.com/tutorials/24-javascript-best-practices-for-beginners--net-5399)
+[Source13](https://code.tutsplus.com/tutorials/24-javascript-best-practices-for-beginners--net-5399)

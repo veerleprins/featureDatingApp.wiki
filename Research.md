@@ -88,10 +88,10 @@ Badoo is an online dating application where users can look for potential matches
 The application was launched in November 2006 and over 200 million users worldwide are uses Badoo to find their potential match.[Source5](https://www.lifewire.com/what-is-badoo-1949440).
 
 ### User intentions:
-The application is generally used to get to know new people. These can be just chats, friendships or dating. [Source8](https://www.lifewire.com/what-is-badoo-1949440)
+The application is generally used to get to know new people. These can be just chats, friendships or dating. [Source6](https://www.lifewire.com/what-is-badoo-1949440)
 
 ### User search:
-Badoo can be used by everyone above 18 since anyone above 18 can create a free account. [Source6](https://badoo.com/en/terms/).
+Badoo can be used by everyone above 18 since anyone above 18 can create a free account. [Source7](https://badoo.com/en/terms/).
 
 ### Filter function:
 The user can find a possible match by using filters. Badoo uses multiple filter options:
