@@ -10,7 +10,7 @@
 9. [Feedback time](https://github.com/veerleprins/featureDatingApp/wiki/Feedback)
 10. [Code Editors]()
 11. [Code Standards]()
-12. [Technical research]()
+12. [Technical research](https://github.com/veerleprins/featureDatingApp/wiki/CodeStandards)
 13. [Linters](https://github.com/veerleprins/featureDatingApp/wiki/Linters)
 
 
