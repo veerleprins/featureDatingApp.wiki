@@ -15,3 +15,15 @@ The following shows what has been done per week:
 - [Workload](https://github.com/veerleprins/featureDatingApp/wiki/Workload)
 - [Sitemap](https://github.com/veerleprins/featureDatingApp/wiki/Sitemap)
 - [Wireframe](https://github.com/veerleprins/featureDatingApp/wiki/Wireframe)
+
+## Week 3:
+- 
+-
+-
+-
+
+## Week 4:
+-
+-
+-
+-

@@ -1,34 +1,16 @@
-# Benchmark creation:
-In the first phase, research was done into existing dating applications. The following applications were looked at: 
-- [Tinder](#tinder)
+# Research:
+In the first phase, research was done into existing dating applications. For this I used the CMD [Benchmark Creation method](https://www.cmdmethods.nl/cards/library/benchmark-creation). In this research I mainly looked at the filter function. The reason for this is that I want to build this specific functionality.
+
+
+The following applications were looked at: 
 - [Bumble](#bumble)
-- [EliteDating](#elitedating)
-- [Hot or Not](#hot-or-not)
+- [Tinder](#tinder)
+- [Badoo](#badoo)
 
-## Tinder: 
-<img width="1672" alt="tinder" src="https://user-images.githubusercontent.com/35265583/74377750-db93cc00-4de4-11ea-96aa-9a7c08187edd.png">
-
-### Description:
-Tinder is an online dating application to find a potential match based on the user's location. To be able to create an account, the user must be at least 18 years old. The user will find his potential match by swiping left or right. [Source1](https://www.help.tinder.com/hc/nl/articles/115003356626-Wat-is-de-minimumleeftijd-voor-Tinder-)
-
-### User intentions:
-Tinder is generally used to get in touch with new people. Sometimes these new connections lead to dating or even long term relationships.
-
-### User search:
-Tinder can be used by anyone above the age of 18. Both hetrosexuals and gays use the application to find the ideal partner. But the largest target group of tinder are people between the age of 25 and 35. [Source2](https://www.masterflirt.nl/tinder-faq/),[Source3](https://dedatingwijzer.nl/tinder/)
-
-### User actions:
-- Creating an account using a facebook account or telephone number.
-- Search within the list of matches.
-- Sending messages/photo's to matches.
-- Receiving messages/photo's from matches.
-
-
-### Playful user interactions:
-- Swipe possible matches ('like'-function).
 
 ## Bumble:
-<img width="1631" alt="bumble" src="https://user-images.githubusercontent.com/35265583/74377734-d5055480-4de4-11ea-9968-b6a50c26f9f1.png">
+<img width="1660" alt="Screenshot of the bumble.com page" src="https://user-images.githubusercontent.com/35265583/77092189-d6d8be00-6a09-11ea-944a-f5605321aaf9.png">
+
 
 ### Description:
 Bumble is an online dating application for singles to get in touch with other singles.
@@ -38,54 +20,99 @@ The application is used to meet new people. There are several Bumble versions: B
 
 ### User search:
 Bumble doesn't focus on a specific target group. However, 
-the largest target group of users is between the age of 25 and 35 years old. There are also more women on Bumble than on other dating applications. [Source4](https://www.datingappkiezen.nl/review/bumble/)
+the largest target group of users is between the age of 25 and 35 years old. There are also more women on Bumble than on other dating applications. [Source1](https://www.datingappkiezen.nl/review/bumble/)
 
-### User actions:
-- Creating an account using a facebook account or telephone number.
-- Create a profile.
-- Sending messages/photo's to matches.
-- Receiving messages/photo's from matches.
+### Filter function:
+The user can find a possible match by using filters. Bumble uses multiple filter options:
+1. filter by gender
+2. filter by age
+3. filter by distance
+4. Additional filters 
 
-### Playful user interactions:
-- Woman must start the conversation in a straight match.
+#### 1. Gender :couple:
+With this filter the user can choose from three options:
+- Men
+- Woman
+- Everyone
 
-## EliteDating:
-<img width="1653" alt="EliteDating" src="https://user-images.githubusercontent.com/35265583/74377742-d9317200-4de4-11ea-8807-b043d290c245.png">
+Bumble uses a checkbox to choose between Men, Woman or everyone.
 
-### Description:
-EliteDating is an online dating platform specially developed for the higher educated.
+#### 2. Age :baby:
+With this filter the user can change the minimum age and the maximum age. Bumble uses a slider with two handles for this. The first handle starts at the age of 18.
 
-### User intentions:
-The application is used to go on dates and to get a serious relationship at the end.
+#### 3. Distance :round_pushpin:
+This filter allows the user to change the distance between him and a possible match. Bumble uses a slider for this.
 
-### User search:
-EliteDating is mainly used by people over 30 with a high education. This can be both heterosexuals and gays. [Source5](https://www.datingsitekiezen.nl/hoger-opgeleiden/elitedating/)
+### 4. Additional :hash:
+Bumble uses additional filter options. The user can therefore also filter on, for example, pet preferences and sports preferences.
 
-### User actions:
-- Creating an account using an email address.
-- Creating a profile using a personality test.
-- Sending messages/photo's to matches.
-- Receiving messages/photo's from matches.
 
-### Playful user interactions:
-- Personality test to determine which users are potential matches. [Source6](https://www.datingsitekiezen.nl/hoger-opgeleiden/elitedating/)
-
-## Hot or not:
-<img width="1566" alt="hotornot" src="https://user-images.githubusercontent.com/35265583/74377748-dafb3580-4de4-11ea-9d76-82a45ad93f44.png">
+## Tinder: 
+<img width="1680" alt="Screenshot of the tinder.com page" src="https://user-images.githubusercontent.com/35265583/77092091-be68a380-6a09-11ea-8f7e-2e69d48bf099.png">
 
 ### Description:
-Hot or Not is an online dating platform on which users rate each other on the attractiveness of the uploaded photo's. Funny fact: It is developed by the makers of the dating application [Badoo](https://badoo.com/nl/).
+Tinder is an online dating application to find a potential match. To be able to create an account, the user must be at least 18 years old. The user will find his potential match by swiping left or right. [Source2](https://www.help.tinder.com/hc/nl/articles/115003356626-Wat-is-de-minimumleeftijd-voor-Tinder-)
 
 ### User intentions:
-The application is generally used to get to know new people. These can be just chats, friendships or dating. [Source7](https://www.datingsitekiezen.nl/jongeren-dating/hot-or-not/)
+Tinder is generally used to get in touch with new people. Sometimes these new connections lead to dating or even long term relationships.
 
 ### User search:
-Hot or Not can be used by everyone since anyone can create a free account. Nevertheless, the application is primarily aimed at young people under the age of 30. [Source8](https://www.datingsitekiezen.nl/jongeren-dating/hot-or-not/)
+Tinder can be used by anyone above the age of 18. Both hetrosexuals and gays use the application to find the ideal partner. But the largest target group of tinder are people between the age of 25 and 35. [Source3](https://www.masterflirt.nl/tinder-faq/),[Source4](https://dedatingwijzer.nl/tinder/)
 
-### User actions:
-- Creating an account using a facebook account.
-- Sending messages/photo's to 'hot' users (=matches).
-- Receiving messages/photo's from 'hot' users (=matches).
 
-### Playful user interactions:
-- Introduction game -> Pressing the cross (not) or the heart (hot).
+### Filter function:
+The user can find a possible match by using filters. Tinder uses 3 filter options:
+1.  filter by gender
+2. filter by age
+3. filter by distance
+
+#### 1. Gender :couple:
+With this filter the user can choose from three options:
+- Men
+- Woman
+- Everyone
+
+Tinder uses a checkbox to choose between Men, Woman or both by selecting both. 
+
+#### 2. Age :baby:
+With this filter the user can change the minimum age and the maximum age. Tinder uses a slider with two handles for this. The first handle starts at the age of 18.
+
+#### 3. Distance :round_pushpin:
+This filter allows the user to change the distance between him and a possible match. Tinder uses a slider for this.
+
+## Badoo:
+<img width="1664" alt="Screenshot of the Badoo.com page" src="https://user-images.githubusercontent.com/35265583/77092307-f07a0580-6a09-11ea-8e54-e2b0f5cd29bb.png">
+
+### Description:
+Badoo is an online dating application where users can look for potential matches. 
+The application was launched in November 2006 and over 200 million users worldwide are uses Badoo to find their potential match.[Source5](https://www.lifewire.com/what-is-badoo-1949440).
+
+### User intentions:
+The application is generally used to get to know new people. These can be just chats, friendships or dating. [Source8](https://www.lifewire.com/what-is-badoo-1949440)
+
+### User search:
+Badoo can be used by everyone above 18 since anyone above 18 can create a free account. [Source6](https://badoo.com/en/terms/).
+
+### Filter function:
+The user can find a possible match by using filters. Badoo uses multiple filter options:
+1. filter by gender
+2. filter by age
+3. filter by distance
+4. Interests
+
+#### 1. Gender :couple:
+With this filter the user can choose from three options:
+- Men
+- Woman
+- Both
+
+Badoo uses a radio button to choose between Men, Woman or Both.
+
+#### 2. Age :baby:
+With this filter the user can change the minimum age and the maximum age. Badoo uses a slider with two handles for this. The first handle starts at the age of 18.
+
+#### 3. Distance :round_pushpin:
+This filter allows the user to change the distance between him and a possible match. Badoo uses a searchbar with live input. Users can search for their own location.
+
+### 4. Interests :hash:
+Badoo uses a interests filter. The user can therefore also filter on hashtags for example music genres.

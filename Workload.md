@@ -1,8 +1,11 @@
 ## HTML:
 #### *Estimated time on HTML:* **05:00 hours**
-The HTML setup will contain 4 pages: 
+The HTML setup will contain 3 pages: 
+1. **Home page / Swipe page**: A page 
+2. **Preferences / Filters**: A page where the user can see and change all the preferences / filters to get potential matches based on the preferences of the user.
+
+
 1. **Menu/settings**: A page where the user can see and change all the settings of the dating application.
-2. **Preferences/filters**: A page where the user can see and change all the preferences/filters to get potential matches based on the preferences of the user.
 3. **Type Preference**: A page where the user can change a specific preference like age, distance or movie genres and ofcourse save the modifications.
 
 The pages are static files written in HTML5 consisting of both text and image elements. 

@@ -15,6 +15,8 @@ To create a dynamic webpage, you need template engines. There are multiple templ
 - handlebars
 - pug
 
+
+### ejs
 First I tested and downloaded ejs with the code line below:
 
 ``` npm install ejs -save ```
@@ -24,4 +26,7 @@ Then I needed to tell express that I want to use ejs as the view engine:
 ``` javascript
 app.set('view engine', 'ejs');
 ```
+
+The next step was to get the paths that 
+
 <!-- Finish this -->

@@ -1,3 +1,5 @@
+# Style guide
+
 My research showed that almost every dating app is used by people aged 18 to even 100 years old. For this reason I have kept the style guide of the app sleek.
 
 ## Logo design:
