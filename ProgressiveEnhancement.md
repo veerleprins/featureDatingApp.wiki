@@ -18,7 +18,8 @@ In my HTML version you can see things like:
 ```html 
 <%if(gender === "man"){%>
 <%="checked"%>
-<%}%>```
+<%}%>
+```
 This is the template ejs that I'm using to load my data. Below you can see my HTML-structure from my select tag with it's options:
 
 ```html
