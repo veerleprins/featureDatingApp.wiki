@@ -1,3 +1,16 @@
+**Front-end:**
+1. [Progressive enhancement](https://github.com/veerleprins/featureDatingApp/wiki/ProgressiveEnhancement)
+2. [Progressive disclosure]()
+3. [Scope](https://github.com/veerleprins/featureDatingApp/wiki/Scope)
+4. [Context](https://github.com/veerleprins/featureDatingApp/wiki/Context)
+5. [Hoisting](https://github.com/veerleprins/featureDatingApp/wiki/Hoisting)
+6. [Closures](https://github.com/veerleprins/featureDatingApp/wiki/Closures)
+
+[Resources](https://github.com/veerleprins/featureDatingApp/wiki/Resources)
+
+
+***
+
 **Project Tech:**
 1. [Research](https://github.com/veerleprins/featureDatingApp/wiki/Research)
 2. [Job story](https://github.com/veerleprins/featureDatingApp/wiki/JobStory)
@@ -24,11 +37,3 @@
 5. [Setting up MongoDB](https://github.com/veerleprins/featureDatingApp/wiki/Database)
 6. [Storage](https://github.com/veerleprins/featureDatingApp/wiki/Storage)
 7. [Sessions](https://github.com/veerleprins/featureDatingApp/wiki/Session)
-
-**Front-end:**
-1. [Hoisting]()
-2. [High order functions]()
-3. [Global & local scope]()
-4. [Prototypes in JavaScript]()
-5. []()
-6. []()
